@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Dawood Ali</title>
+    <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+
+    <div id="top-navbar">
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="projects.html">Projects</a>
+            <a href="Contact_me.html">Contact</a>
+        </nav>
+    </div>
+
+    <div id="hero">
+        <h1>Contact Me</h1>
+        <p class="subtitle">Get in touch — I'd love to hear from you</p>
+    </div>
+
+    <div class="page-content">
+
+        <div class="section-card contact-card">
+            <h2 class="section-title">Send a Message</h2>
+            <form action="https://formsubmit.co/dawoodali8799@gmail.com" method="POST" id="contactForm">
+
+                <div class="form-field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required />
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="abc@example.com" required />
+                </div>
+
+                <div class="form-field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Enter your query" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+
+        <div class="section-card">
+            <h2 class="section-title">Other Ways to Reach Me</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-label">Email</div>
+                    <div class="info-value">dawoodali8799@gmail.com</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Location</div>
+                    <div class="info-value">Karachi, Pakistan</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">University</div>
+                    <div class="info-value">MAJU, Karachi</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="footer-navbar">
+        <p class="footer-copy">2026 Dawood Ali - All Rights Reserved</p>
+    </div>
+
+    <div class="toast" id="toast">Message sent successfully!</div>
+
+</body>
+</html>
